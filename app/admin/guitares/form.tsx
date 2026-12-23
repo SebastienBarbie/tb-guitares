@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type ChangeEvent } from "react";
 import { createClient } from "@/lib/supabase/client";
 import { saveGuitar } from "../actions";
 
@@ -24,7 +24,7 @@ export default function GuitarForm({ guitar }: { guitar?: Guitar }) {
   const [uploading, setUploading] = useState(false);
   const [uploadMessage, setUploadMessage] = useState("");
 
-  async function uploadImages(event: React.ChangeEvent<HTMLInputElement>) {
+  async function uploadImages(event: ChangeEvent<HTMLInputElement>) {
     const files = Array.from(event.target.files || []);
     if (!files.length) return;
     setUploading(true);
