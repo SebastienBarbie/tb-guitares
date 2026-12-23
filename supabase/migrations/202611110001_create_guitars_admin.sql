@@ -1,4 +1,4 @@
--- TB GUITARES : catalogue et administrateurs
+-- Sepo Guitares : catalogue et administrateurs
 create extension if not exists pgcrypto;
 
 create table if not exists public.admin_users (
