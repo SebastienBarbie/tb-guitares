@@ -23,10 +23,10 @@ export default async function Home() {
     </section>
     <section id="maison" className="bg-[#eae7df] py-24">
       <div className="container grid gap-12 md:grid-cols-2 md:items-center">
-        <div><p className="eyebrow">L'esprit Sepo Guitares</p><h2 className="display mt-4 text-5xl leading-tight">Des instruments.<br/>Et des histoires.</h2></div>
+        <div><p className="eyebrow">Une guitare qui te ressemble</p><h2 className="display mt-4 text-5xl leading-tight">Envie de créer<br/>ta guitare ?</h2></div>
         <div className="max-w-lg text-sm leading-8 text-[var(--muted)]">
-          <p>Chaque guitare mérite une attention particulière. Sepo Guitares propose une sélection d'instruments de caractère, avec un regard attentif porté à leur son, leur état et leur singularité.</p>
-          <Link href="/contact" className="button mt-8">Parlons guitare</Link>
+          <p>Tu as une idée précise en tête ou simplement une envie qui ne demande qu'à prendre forme ? Parlons de ton projet : choix des bois, forme, micros, finitions… Ensemble, imaginons une guitare unique, pensée autour de ton jeu et de ta personnalité.</p>
+          <Link href="/contact" className="button mt-8">Parlons de ton projet</Link>
         </div>
       </div>
     </section>
